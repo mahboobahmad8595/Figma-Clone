@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul li {
+    list-style: none;
+}
+
+    a {
+    color: black;
+    text-decoration: none;
+}
+
+/*! Background Color */
+
+.button-color {
+    background-color: #F25F3A;
+    border: none;
+}
+
+/*! Text Color */
+
+
+.black {
+    color: black;
+}
+
+.white {
+    color: white;
+}
+
+.gray {
+    color: gray;
+}
+
+/*! Margin */
+
+.margin {
+    margin: 80px auto;
+}
